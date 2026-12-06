@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.7.1.bin",
-  "size": 1592096,
-  "md5": "d0ccbe75dc152746781fcf9c6c17911a",
-  "notes": "Memory fix"
+  "version": "1.7.2",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.7.2.bin",
+  "size": 1599040,
+  "md5": "0ab2e79cfd84c7ff1e1498598a89cbab",
+  "notes": "Connection fixes"
 }
