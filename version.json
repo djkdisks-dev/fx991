@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.5.0.bin",
-  "size": 1536432,
-  "md5": "dcd45256854d2e9df3b8bd7ce90cb07d",
-  "notes": "Wi-Fi setup, courses"
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.6.0.bin",
+  "size": 1581728,
+  "md5": "b5719455abdfd844cfefc03742dba8bc",
+  "notes": "Drawings"
 }
