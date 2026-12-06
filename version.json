@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.8.1.bin",
-  "size": 1601088,
-  "md5": "1bc18acb172e06e0f07a34251d2c8524",
-  "notes": "LG style"
+  "version": "1.8.2",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.8.2.bin",
+  "size": 1601072,
+  "md5": "d459f3d398f0ea552bc680e680b03382",
+  "notes": "Dashes"
 }
