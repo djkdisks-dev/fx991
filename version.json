@@ -1,7 +1,7 @@
 {
-  "version": "1.8.3",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.8.3.bin",
-  "size": 1606352,
-  "md5": "441204c04cc4af456b02b42a933f2fa5",
-  "notes": "Wide matrices and gr"
+  "version": "1.9.0",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.9.0.bin",
+  "size": 1622352,
+  "md5": "4e0d94357fd78ab8712b90aef7997565",
+  "notes": "Numbered course step"
 }
