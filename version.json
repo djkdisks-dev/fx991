@@ -1,7 +1,7 @@
 {
-  "version": "1.10.3",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.3.bin",
-  "size": 1631088,
-  "md5": "e7ef39115f6f173b58cf2e3de167be66",
-  "notes": "Third test run: tran"
+  "version": "1.10.4",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.4.bin",
+  "size": 1633440,
+  "md5": "e736357dc04494818c0ed481b3ec4b9b",
+  "notes": "Delete saved answers"
 }
