@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.9.1.bin",
-  "size": 1623568,
-  "md5": "b9465f7afe212a981e8c2869d5813d6a",
-  "notes": "Bode: each term's ow"
+  "version": "1.10.0",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.0.bin",
+  "size": 1628224,
+  "md5": "bfe5f836156dab6679cfd6fe90733698",
+  "notes": "Course method for ev"
 }
