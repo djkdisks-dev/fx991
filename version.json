@@ -1,7 +1,7 @@
 {
-  "version": "1.10.4",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.4.bin",
-  "size": 1633440,
-  "md5": "e736357dc04494818c0ed481b3ec4b9b",
-  "notes": "Delete saved answers"
+  "version": "1.10.5",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.5.bin",
+  "size": 1685120,
+  "md5": "5b83bdbbdd59dd9978b8f6ab63a1a7cd",
+  "notes": "Heat transfer draws"
 }
