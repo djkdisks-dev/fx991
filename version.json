@@ -1,7 +1,7 @@
 {
-  "version": "1.10.6",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.6.bin",
-  "size": 1893136,
-  "md5": "9066aadfc319af0ed3b21388032f67ba",
-  "notes": "Free-body diagrams"
+  "version": "1.10.7",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.7.bin",
+  "size": 1912944,
+  "md5": "a32dfe059efab1210affb03c0be736de",
+  "notes": "Gear and mechanisms"
 }
