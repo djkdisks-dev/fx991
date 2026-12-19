@@ -1,7 +1,7 @@
 {
-  "version": "1.10.7",
-  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.7.bin",
-  "size": 1912944,
-  "md5": "a32dfe059efab1210affb03c0be736de",
-  "notes": "Gear and mechanisms"
+  "version": "1.10.8",
+  "url": "https://raw.githubusercontent.com/djkdisks-dev/fx991/main/firmware/fx991-v1.10.8.bin",
+  "size": 1967744,
+  "md5": "01fd0c96826f543285105c0f5a7a1f03",
+  "notes": "Compact gear views"
 }
